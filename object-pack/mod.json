@@ -6,7 +6,7 @@
 	"contact" : "https://discord.gg/chBT42V",
 	"modType" : "Objects",
 	"compatibility" : {
-		"min" : "1.6.0"
+		"min" : "1.8.0"
 	},
 	"changelog" : {
 		"1.1.2" : [

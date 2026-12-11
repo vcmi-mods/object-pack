@@ -34,7 +34,7 @@
 				],
 				"onVisitedMessage" : "{Central Warehouse}\r\n\r\nThe owner of the storage is apologising: 'I am sorry Milord, we are empty. Please, return next week!'",
 				"resetParameters" : {
-					"period" : 7,
+					"days" : 7,
 					"visitors" : true
 				},
 				"visitMode" : "once",
